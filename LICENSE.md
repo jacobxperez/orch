@@ -1,8 +1,14 @@
-# Orch License Index
+# Orch® License Index
 
-The public Orch distribution uses a **multi-license boundary** to separate Apache-licensed public integration materials from the sealed Orch runtime artifact.
+> **DRAFT — OORM-2 LICENSE ALIGNMENT. NOT APPROVED FOR PUBLICATION.**
+>
+> This proposed index describes the intended Orch Open Runtime Model. It does not modify any currently applicable license or independently grant rights. Final publication requires approval and application of the operative Orch Runtime EULA.
 
-For a plain-language explanation of this model, see [DISTRIBUTION.md](./DISTRIBUTION.md).
+Orch® uses a **multi-license distribution model** that distinguishes Apache-licensed public integration materials, proprietary sealed runtime artifacts, and separately contracted premium rights and services.
+
+This document is an informational license index. Rights and obligations are determined by the applicable license or separate agreement, not by this summary.
+
+For a plain-language explanation of the distribution model, see [DISTRIBUTION.md](./DISTRIBUTION.md).
 
 ---
 
@@ -10,47 +16,93 @@ For a plain-language explanation of this model, see [DISTRIBUTION.md](./DISTRIBU
 
 **Applies to:**
 
-- Apache-licensed public integration materials included in the public Orch distribution, except the Runtime Artifact Set
+Public integration materials expressly designated as licensed under Apache License 2.0.
 
-This includes public proxies, SDKs, CLI tools, docs, examples, website materials, and other public integration surfaces unless explicitly excluded.
+Depending on their individual license designations, these materials may include:
 
-See the full license text: [LICENSE-APACHE.md](./LICENSE-APACHE.md)
+- Public API proxies and integration interfaces
+- SDKs, adapters, and integration utilities
+- CLI tools
+- Examples and documentation
+- Other expressly Apache-licensed public integration materials
+
+The presence of a file in the public Orch distribution does not, by itself, establish that it is Apache-licensed.
+
+Apache License 2.0 permits use, modification, and redistribution of covered materials subject to its terms.
+
+See the full license text: [LICENSE-APACHE.md](./LICENSE-APACHE.md).
 
 ---
 
 ## 2) Orch Runtime EULA
 
-**Applies to the Runtime Artifact Set.**
+**Applies to:**
 
-The Runtime Artifact Set includes:
+Official sealed Orch WebAssembly runtime binaries and accompanying materials expressly identified as governed by the Orch Runtime EULA in the applicable official release inventory.
 
-- the sealed Orch runtime binary named `orch*.wasm`
-- runtime fingerprints
-- runtime manifests
-- runtime notices
-- policy bundles
-- provenance sidecars
-- attestation sidecars
-- integrity sidecars
-- other runtime sidecars shipped with or for the sealed runtime
+The Runtime Artifact Set may include:
 
-**Key Notes:**
+- Official, unmodified `orch*.wasm` runtime binaries identified by the applicable release
+- Accompanying sidecars expressly designated as EULA-governed
 
-- The Runtime Artifact Set is not licensed under Apache License 2.0.
-- It is provided for Evaluation Use only under [RUNTIME-EULA.md](./RUNTIME-EULA.md).
-- Production, hosted, embedded, internal business, OEM, or commercial use requires a commercial license.
+Runtime manifests, notices, fingerprints, provenance materials, verification components, policy materials, and other accompanying files are **not automatically governed by the Runtime EULA** merely because they are distributed with the runtime.
 
-Commercial licensing options: [COMMERCIAL.md](./COMMERCIAL.md)
+Their applicable licenses and required accompanying materials must be identified through the official release inventory and the relevant individual license designations.
+
+### Intended Runtime Licensing Model
+
+Under the proposed Orch Open Runtime Model, the applicable Runtime EULA would permit qualifying recipients to:
+
+- Download and execute official runtime binaries without a runtime license fee
+- Use the runtime for development, testing, education, and research
+- Use the runtime for internal business operations
+- Deploy the runtime in ordinary commercial and production applications
+- Operate ordinary proprietary and open-source applications or SaaS products powered by Orch
+- Include exact, unmodified official runtime binaries in qualifying application distributions, subject to applicable conditions
+
+The sealed runtime remains **proprietary and source-protected**.
+
+A no-fee execution grant does not provide proprietary source-code access, permission to modify or redistribute altered runtime binaries, or authorization to claim official certification or endorsement.
+
+Standalone third-party runtime redistribution services and separately offered general-purpose runtime platforms remain subject to the restrictions and reserved-rights provisions of the applicable Runtime EULA.
+
+See [RUNTIME-EULA.md](./RUNTIME-EULA.md) for the controlling terms once the proposed agreement has been approved and made operative.
+
+---
+
+## 3) Separately Contracted Rights and Premium Services
+
+Orch may offer separate agreements for rights or services beyond the ordinary runtime grant, including:
+
+- General-purpose Orch runtime platform hosting rights
+- Specialized standalone or white-label runtime distribution rights
+- Authorized custom runtime builds or proprietary source arrangements
+- Official certification and certification-mark permissions
+- Managed verification and enterprise assurance
+- Enterprise support, service-level agreements, maintenance, and indemnification
+
+**Ordinary commercial or production execution does not, by itself, require a paid enterprise agreement under the intended no-fee model.**
+
+A qualifying ordinary SaaS application does not become a separately licensed general-purpose runtime platform merely because it charges customers, uses cloud hosting, or supports application-specific configurable workflows.
+
+For premium offerings and separately licensed rights, see [COMMERCIAL.md](./COMMERCIAL.md), subject to its coordinated OORM-3 revision.
 
 ---
 
 ## Summary Table
 
-| Component | License Type |
+| Component or Service | Applicable License or Agreement |
 | --- | --- |
-| Apache-licensed public integration materials, excluding the Runtime Artifact Set | Apache License 2.0 |
-| Runtime Artifact Set | Orch Runtime EULA (Evaluation Only) |
+| Public integration materials expressly designated Apache-licensed | Apache License 2.0 |
+| Official sealed runtime binaries and expressly designated proprietary accompanying materials | Orch Runtime EULA — proposed no-fee ordinary-use model |
+| Other separately licensed files and third-party components | Their expressly applicable licenses |
+| Separately reserved runtime-platform, specialized distribution, or certification rights | Separate written agreement where required |
+| Optional enterprise support and premium services | Applicable service agreement |
+
+The applicable license and approved release inventory determine the actual rights and conditions for each component.
+
+This index does not independently grant copyright, patent, trademark, runtime modification, redistribution, certification, or hosting rights.
 
 ---
 
-© 2026 Jacob Perez. Orch® is a trademark of Jacob Perez. All rights reserved.
+© 2026 Jacob Perez. Orch® is a registered trademark of Jacob Perez. All rights reserved.

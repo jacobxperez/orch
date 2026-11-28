@@ -8,15 +8,15 @@
     "browser": {
       "file": "orch.browser.wasm",
       "previewTarget": "browser",
-      "sha256": "05e6a8c9d8988a826e03c0d3748f371d3c1f5c693905b7003349cf27cd050a8b",
-      "sizeBytes": 81602
+      "sha256": "563e0a32aec904474cd89dc594f35da4ae569175c10b0db9e84cd26fe579045f",
+      "sizeBytes": 82254
     },
     "wasi": {
       "file": "orch.wasi.wasm",
       "previewTarget": "wasi-p1",
-      "sha256": "f0f66176a0c62dea93af24cfeb19e82ea10b34ad37281bce10b754b16dfb9de0",
-      "sizeBytes": 81599
+      "sha256": "937db695e43950709b28cd429a5a3b8db09e1c4d7bc89c19b9ed228428010912",
+      "sizeBytes": 82251
     }
   },
-  "version": "0.1.1-052157ef"
+  "version": "0.1.1-f928aa93"
 }
